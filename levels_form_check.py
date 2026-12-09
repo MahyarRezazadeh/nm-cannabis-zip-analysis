@@ -17,7 +17,7 @@ import matplotlib.pyplot as plt
 
 BASE = r"C:\Users\mahya\OneDrive - Simon Fraser University (1sfu)\Desktop\Marijuana spollover effect\New Mexico project"
 TBL = os.path.join(BASE, "tables")
-SP = r"C:\Users\mahya\AppData\Local\Temp\claude\C--Users-mahya\ff85abd8-d475-4e64-b705-5f9059643e0c\scratchpad"
+SP = r"scratch"
 REF = "2022Q2"
 
 d = pd.read_csv(os.path.join(TBL, "nm_zip_panel_corrected.csv"), dtype={"zip5": str, "county_fips": str})

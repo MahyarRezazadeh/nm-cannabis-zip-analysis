@@ -17,7 +17,7 @@ import pandas as pd
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 TBL = os.path.join(BASE, "tables")
-SCRATCH = r"C:\Users\mahya\AppData\Local\Temp\claude\C--Users-mahya\b58dba2e-28c6-4dc5-b9da-8c0cf751f866\scratchpad"
+SCRATCH = r"scratch"
 
 N_TX_INTERIOR = 80
 
